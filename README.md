@@ -32,9 +32,7 @@
 
 ## 📍 Descripción General
 
-<code>❯ API-CMS es una solución CMS "headless" o sin cabeza que proporciona una API RESTful para gestionar contenido de manera flexible. A diferencia de los CMS tradicionales, se enfoca exclusivamente en la capa de datos, permitiendo a los desarrolladores utilizar cualquier tecnología de frontend (como React, Vue o Angular) para consumir el contenido. Es ideal para proyectos que requieren una separación completa entre la lógica del backend y la presentación visual.
-
-</code>
+<code>❯ API-CMS es una solución CMS "headless" o sin cabeza que proporciona una API RESTful para gestionar contenido de manera flexible. A diferencia de los CMS tradicionales, se enfoca exclusivamente en la capa de datos, permitiendo a los desarrolladores utilizar cualquier tecnología de frontend (como React, Vue o Angular) para consumir el contenido. Es ideal para proyectos que requieren una separación completa entre la lógica del backend y la presentación visual.</code>
 
 ---
 
