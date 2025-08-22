@@ -10,7 +10,7 @@
 <p align="center">Construido con las siguientes herramientas y tecnologías:</p>
 <p align="center">
 	<a href="https://skillicons.dev">
-		<img src="https://skillicons.dev/icons?i=express,md,sequelize,jsonwebtoken,zod">
+		<img src="https://skillicons.dev/icons?i=express,md,sequelize">
 	</a></p>
 <br>
 
