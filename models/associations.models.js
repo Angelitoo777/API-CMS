@@ -1,4 +1,5 @@
 import { User, Roles } from './user.model.js'
+import { CmsPost } from './cms.models.js'
 
 User.belongsToMany(Roles, {
   through: 'users_roles',
@@ -14,4 +15,12 @@ Roles.belongsToMany(User, {
   as: 'users'
 })
 
-export { User, Roles }
+User.hasMany(CmsPost, {
+  foreignKey: 'authorId'
+})
+
+CmsPost.belongsTo(User, {
+  foreignKey: 'authorId'
+})
+
+export { User, Roles, CmsPost }
